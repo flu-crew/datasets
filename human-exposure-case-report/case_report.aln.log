@@ -1,0 +1,718 @@
+IQ-TREE version 3.1.3 for Linux x86 64-bit built Jul 26 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    ARSIAAME5TQNGU1 (AVX2, FMA3, 31 GB RAM)
+Command: iqtree -T AUTO -s case_report.aln -m MFP -B 1000 --bnni --alrt 1000
+Seed:    193696 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Aug 11 17:31:01 2026
+Kernel:  AVX+FMA - auto-detect threads (32 CPU cores detected)
+
+Reading alignment file case_report.aln ... Fasta format detected
+Reading fasta file: done in 0.025048 secs using 32.13% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.0353861 secs using 3046% CPU
+Alignment has 446 sequences with 1720 columns, 965 distinct patterns
+832 parsimony-informative, 120 singleton sites, 768 constant sites
+                                                                   Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.021385 secs using 2893% CPU
+   1  A/swine/Pennsylvania/A02636577/2022|1990.4.a|2022-03-16              1.10%    passed     97.47%
+   2  A/swine/Indiana/A02861538/2023|2010.2|2023-05-25                     1.10%    passed     99.10%
+   3  A/swine/North_Carolina/A02636571/2022|1990.4.a|2022-03-16            1.10%    passed     98.62%
+   4  A/swine/ISU-Missouri/A02861843/2023|2010.1|2023-09-27                1.10%    passed     98.86%
+   5  A/swine/Iowa/A02751211/2022|2010.1|2022-11-09                        1.10%    passed     99.71%
+   6  A/swine/Indiana/A02751202/2022|1990.4.a|2022-11-07                   1.22%    passed     97.18%
+   7  A/swine/Indiana/A02751164/2022|2010.1|2022-11-02                     1.10%    passed     99.81%
+   8  A/swine/North_Carolina/A02861240/2023|2010.1|2023-02-27              1.10%    passed     99.19%
+   9  A/swine/Iowa/A02636358/2022|1990.4.a|2022-01-03                      1.10%    passed     96.51%
+  10  A/swine/Iowa/A02636362/2022|1990.4.a|2022-01-05                      1.16%    passed     96.56%
+  11  A/swine/Texas/A02636569/2022|2010.1|2022-03-17                       1.10%    passed     99.72%
+  12  A/swine/Kansas/A02978456/2023|1990.4.b1|2023-03-16                   1.10%    passed     84.33%
+  13  A/swine/Iowa/A02750825/2022|2010.1|2022-08-24                        1.10%    passed     91.20%
+  14  A/swine/Texas/A02711846/2022|2010.1|2022-06-09                       1.16%    passed     99.95%
+  15  A/swine/Minnesota/A02978449/2023|1990.4.a|2023-03-14                 1.16%    passed     98.26%
+  16  A/swine/Minnesota/A02978444/2023|1990.4.a|2023-03-06                 1.16%    passed     98.62%
+  17  A/swine/Iowa/A02978451/2023|1990.4.a|2023-03-08                      1.16%    passed     98.26%
+  18  A/swine/Iowa/A02978443/2023|2010.1|2023-02-24                        1.10%    passed     98.89%
+  19  A/swine/Minnesota/A02710699/2022|2010.1|2022-05-31                   1.10%    passed     98.88%
+  20  A/swine/Kansas/A02978429/2023|1990.4.b1|2023-02-10                   1.10%    passed     72.36%
+  21  A/swine/Minnesota/A02710709/2022|2010.1|2022-07-06                   1.10%    passed     94.81%
+  22  A/swine/Colorado/A02978450/2023|1990.4.a|2023-03-13                  1.16%    passed     92.99%
+  23  A/swine/Indiana/A02861251/2023|2010.2|2023-03-01                     1.10%    passed     96.46%
+  24  A/swine/Colorado/A02710706/2022|1990.4.a|2022-06-09                  1.10%    passed     96.68%
+  25  A/swine/Iowa/A02636498/2022|1990.4.a|2022-02-17                      1.10%    passed     97.01%
+  26  A/swine/Colorado/A02978445/2023|1990.4.b1|2023-03-08                 1.10%    passed     75.76%
+  27  A/swine/Oklahoma/A02711859/2022|2010.1|2022-08-03                    1.10%    passed     99.78%
+  28  A/swine/Iowa/A02978442/2023|2010.1|2023-02-28                        1.40%    passed     99.53%
+  29  A/swine/Minnesota/A02978530/2023|1990.4.a|2023-06-09                 1.10%    passed     98.83%
+  30  A/swine/Oklahoma/A02710704/2022|2010.1|2022-06-08                    1.10%    passed     98.89%
+  31  A/swine/North_Carolina/A02978522/2023|1990.4.a|2023-05-11            1.16%    passed     99.35%
+  32  A/swine/Minnesota/A02978541/2023|2010.1|2023-07-03                   1.10%    passed     91.95%
+  33  A/swine/North_Carolina/A02246974/2021|1990.4.a|2021-10-07            1.16%    passed     98.65%
+  34  A/swine/Texas/A02978457/2023|H3N1|2010.1|2023-03-20                  1.22%    passed     98.75%
+  35  A/swine/Okhaloma/A02978463/2023|2010.1|2023-03-30                    1.10%    passed     90.28%
+  36  A/swine/North_Carolina/A02636574/2022|1990.4.a|2022-03-16            1.10%    passed     97.47%
+  37  A/swine/Indiana/A02861560/2023|2010.1|2023-06-05                     1.10%    passed     99.83%
+  38  A/swine/North_Carolina/A02861259/2023|1990.4.a|2023-03-09            1.10%    passed     98.78%
+  39  A/swine/Nebraska/A02246971/2021|2010.1|2021-10-04                    1.10%    passed     95.70%
+  40  A/swine/Iowa/A02750734/2022|1990.4.a|2022-07-19                      1.10%    passed     88.54%
+  41  A/swine/Iowa/A02750729/2022|2010.1|2022-07-19                        1.16%    passed     99.95%
+  42  A/swine/Iowa/A02750722/2022|1990.4.a|2022-07-14                      1.10%    passed     96.45%
+  43  A/swine/Ohio/A02684929/2023|2010.1|2023-03-15                        1.10%    passed     94.20%
+  44  A/swine/Ohio/A02684930/2023|2010.2|2023-03-13                        1.10%    passed     99.08%
+  45  A/swine/Iowa/A02750740/2022|2010.2|2022-07-26                        1.10%    passed     91.96%
+  46  A/swine/Ohio/A02685126/2023|2010.2|2023-04-10                        1.10%    passed     98.84%
+  47  A/swine/Indiana/A02750741/2022|2010.1|2022-07-26                     1.10%    passed     99.83%
+  48  A/swine/Ohio/A02684928/2023|2010.2|2023-03-27                        1.10%    passed     98.42%
+  49  A/swine/Minnesota/A02978521/2023|1990.4.a|2023-05-10                 1.16%    passed     98.45%
+  50  A/swine/Indiana/A02751460/2023|1990.4.a|2023-01-10                   1.10%    passed     91.82%
+  51  A/swine/Minnesota/A02710707/2022|2010.1|2022-06-28                   1.10%    passed     99.61%
+  52  A/swine/Ohio/A02751357/2022|2010.1|2022-12-27                        1.10%    passed     99.20%
+  53  A/swine/Iowa/A02751444/2022|1990.4.a|2022-12-27                      1.10%    passed     97.47%
+  54  A/swine/Ohio/A02751354/2022|2010.1|2022-12-27                        1.10%    passed     99.20%
+  55  A/swine/Kansas/A02978511/2023|2010.1|2023-05-04                      1.10%    passed     98.51%
+  56  A/swine/Ohio/A02751356/2022|2010.1|2022-12-21                        1.10%    passed     99.20%
+  57  A/swine/Kansas/A02978505/2023|2010.1|2023-05-04                      3.90%    passed     99.39%
+  58  A/swine/Illinois/A02751344/2022|2010.1|2022-12-19                    1.10%    passed     96.71%
+  59  A/swine/Ohio/A02751512/2023|2010.1|2023-02-02                        1.10%    passed     99.53%
+  60  A/swine/Missouri/A02751448/2023|2010.1|2023-01-03                    1.10%    passed     92.32%
+  61  A/swine/North_Carolina/A02751333/2022|Other-Human|2022-12-13         1.10%    passed     87.60%
+  62  A/swine/Indiana/A02751435/2022|1990.4.a|2022-12-27                   1.10%    passed     97.18%
+  63  A/swine/Illinois/A02751180/2022|1990.4.a|2022-11-04                  1.10%    passed     99.07%
+  64  A/swine/Pennsylvania/A02636383/2022|1990.4.a|2022-01-13              1.10%    passed     97.99%
+  65  A/swine/North_Carolina/A02751351/2022|1990.4.a|2022-12-20            1.10%    passed     97.83%
+  66  A/swine/Kansas/A02751452/2023|1990.4.a|2023-01-05                    1.10%    passed     95.78%
+  67  A/swine/Iowa/A02636356/2022|1990.4.a|2022-01-05                      1.10%    passed     98.31%
+  68  A/swine/North_Carolina/A02636348/2022|1990.4.a|2022-01-14            1.10%    passed     99.27%
+  69  A/swine/Illinois/A02751440/2022|2010.1|2022-12-29                    1.10%    passed     99.41%
+  70  A/swine/Iowa/A02751212/2022|2010.1|2022-11-09                        1.10%    passed     92.45%
+  71  A/swine/Pennsylvania/A02751451/2023|1990.4.a|2023-01-05              1.10%    passed     96.68%
+  72  A/swine/Iowa/A02751433/2022|2010.1|2022-12-23                        1.10%    passed     98.89%
+  73  A/swine/Minnesota/A02751446/2023|2010.1|2023-01-02                   1.10%    passed     97.69%
+  74  A/swine/North_Carolina/A02636370/2022|1990.4.a|2022-01-05            1.10%    passed     96.59%
+  75  A/swine/Indiana/A02636329/2022|1990.4.a|2022-01-17                   1.10%    passed     94.62%
+  76  A/swine/Iowa/A02750661/2022|1990.4.a|2022-06-23                      1.10%    passed     98.69%
+  77  A/swine/Nebraska/A02751434/2022|1990.4.i|2022-12-23                  1.10%    passed     53.77%
+  78  A/swine/Iowa/A02636369/2022|2010.1|2022-01-10                        1.10%    passed     98.28%
+  79  A/swine/Illinois/A02751215/2022|2010.1|2022-11-09                    1.10%    passed     94.78%
+  80  A/swine/Missouri/A02636364/2022|2010.1|2022-01-06                    1.16%    passed     99.80%
+  81  A/swine/Minnesota/A02751436/2022|1990.4.a|2022-12-27                 1.22%    passed     96.65%
+  82  A/swine/Michigan/A02751447/2023|2010.1|2023-01-02                    1.34%    passed     99.05%
+  83  A/swine/Illinois/A02751170/2022|1990.4.a|2022-11-03                  1.10%    passed     92.31%
+  84  A/swine/Iowa/A02636396/2022|2010.1|2022-01-27                        1.10%    passed     96.76%
+  85  A/swine/North_Carolina/A02751467/2023|1990.4.a|2023-01-09            1.10%    passed     99.82%
+  86  A/swine/Iowa/A02751466/2023|1990.4.a|2023-01-13                      1.10%    passed     97.18%
+  87  A/swine/Iowa/A02751166/2022|2010.1|2022-11-01                        1.10%    passed     99.08%
+  88  A/swine/Indiana/A02751480/2023|1990.4.a|2023-01-17                   1.10%    passed     92.02%
+  89  A/swine/Pennsylvania/A02751476/2023|1990.4.a|2023-01-17              1.10%    passed     99.20%
+  90  A/swine/Iowa/A02751168/2022|2010.1|2022-11-03                        1.10%    passed     91.86%
+  91  A/swine/North_Carolina/A02751477/2023|2010.1|2023-01-12              1.10%    passed     99.55%
+  92  A/swine/Minnesota/A02751160/2022|2010.1|2022-11-01                   1.16%    passed     98.17%
+  93  A/swine/Iowa/A02751206/2022|2010.1|2022-11-08                        1.10%    passed     99.72%
+  94  A/swine/Indiana/A02758602/2023|2010.2|2023-02-02                     1.10%    passed     94.81%
+  95  A/swine/Illinois/A02751224/2022|1990.4.a|2022-11-08                  1.10%    passed     92.00%
+  96  A/swine/Nebraska/A02524410/2022|1990.4.a|2022-06-22                  1.10%    passed     97.01%
+  97  A/swine/Ohio/A02751478/2023|2010.1|2023-01-17                        1.10%    passed     99.74%
+  98  A/swine/Iowa/A02751463/2023|2010.1|2023-01-12                        1.16%    passed     99.31%
+  99  A/swine/Illinois/A02751155/2022|2010.1|2022-11-01                    1.10%    passed     99.58%
+ 100  A/swine/North_Carolina/A02751569/2023|1990.4.a|2023-02-09            1.10%    passed     93.87%
+ 101  A/swine/Ohio/A02751292/2022|Other-Human-2020|2022-12-01              1.10%    passed     84.99%
+ 102  A/swine/North_Carolina/A02751330/2022|Other-Human-2020|2022-12-07    1.10%    passed     90.18%
+ 103  A/swine/Iowa/A02751203/2022|1990.4.a|2022-11-08                      1.10%    passed     97.47%
+ 104  A/swine/Iowa/A02751483/2022|2010.1|2022-12-08                        1.40%    passed     99.14%
+ 105  A/swine/Indiana/A02751182/2022|2010.1|2022-11-04                     1.10%    passed     99.53%
+ 106  A/swine/Illinois/A02750653/2022|2010.1|2022-06-14                    1.10%    passed     98.73%
+ 107  A/swine/Illinois/A02751201/2022||2022-11-07                          1.10%    passed     99.17%
+ 108  A/swine/Minnesota/A02751150/2022|2010.1|2022-10-29                   1.10%    passed     99.74%
+ 109  A/swine/Iowa/A02751151/2022|2010.1|2022-10-31                        1.10%    passed     99.75%
+ 110  A/swine/Indiana/A02751162/2022|2010.1|2022-11-01                     1.10%    passed     99.74%
+ 111  A/swine/Iowa/A02751105/2022|1990.4.a|2022-10-26                      1.10%    passed     95.87%
+ 112  A/swine/Ohio/A02751145/2022|2010.1|2022-10-27                        1.10%    passed     99.53%
+ 113  A/swine/Iowa/A02751181/2022|1990.4.a|2022-11-03                      1.10%    passed     99.34%
+ 114  A/swine/Iowa/A02861638/2023|2010.1|2023-07-10                        1.10%    passed     99.43%
+ 115  A/swine/North_Carolina/A02750954/2022|1990.4.a|2022-10-04            1.10%    passed     99.73%
+ 116  A/swine/Iowa/A02861646/2023|2010.1|2023-07-14                        1.10%    passed     98.09%
+ 117  A/swine/Iowa/A02750726/2022|2010.1|2022-07-15                        1.16%    passed     98.80%
+ 118  A/swine/Iowa/A02750724/2022|2010.1|2022-07-18                        1.10%    passed     99.50%
+ 119  A/swine/Iowa/A02750728/2022|2010.1|2022-07-17                        1.10%    passed     99.10%
+ 120  A/swine/Kansas/A02750656/2022|2010.1|2022-06-16                      1.10%    passed     93.35%
+ 121  A/swine/Iowa/A02750730/2022|2010.1|2022-07-19                        1.10%    passed     99.93%
+ 122  A/swine/North_Carolina/A02750736/2022|1990.4.a|2022-07-26            1.16%    passed     99.69%
+ 123  A/swine/Minnesota/A02861661/2023|1990.4.a|2023-07-14                 1.10%    passed     95.00%
+ 124  A/swine/Minnesota/A02712632/2022|1990.4.a|2022-11-30                 1.16%    passed     97.29%
+ 125  A/swine/Indiana/A02861625/ISU-2023|2010.2|2023-06-29                 1.10%    passed     96.03%
+ 126  A/swine/Minnesota/A02711594/2022|2010.1|2022-11-02                   1.22%    passed     99.69%
+ 127  A/swine/Iowa/A02861665/2023|2010.1|2023-07-17                        1.10%    passed     99.19%
+ 128  A/swine/Iowa/A02711598/2022|2010.1|2022-11-07                        1.10%    passed     97.37%
+ 129  A/swine/Iowa/A02751538/2023|1990.4.a|2023-02-01                      1.10%    passed     99.24%
+ 130  A/swine/Iowa/A02751425/2022|2010.1|2022-12-08                        1.10%    passed     99.67%
+ 131  A/swine/Iowa/A02712637/2022|2010.1|2022-12-09                        1.10%    passed     99.34%
+ 132  A/swine/North_Carolina/A02750890/2022|1990.4.a|2022-09-13            1.10%    passed     99.29%
+ 133  A/swine/Iowa/A02750897/2022|1990.4.a|2022-09-12                      1.10%    passed     99.35%
+ 134  A/swine/Iowa/A02750896/2022|1990.4.a|2022-09-15                      1.10%    passed     97.47%
+ 135  A/swine/Iowa/A02636488/2022|2010.1|2022-02-11                        1.10%    passed     99.41%
+ 136  A/swine/Iowa/A02636640/2022|1990.4.a|2022-04-11                      1.10%    passed     92.74%
+ 137  A/swine/Iowa/A02636489/2022|1990.4.a|2022-02-14                      1.10%    passed     98.78%
+ 138  A/swine/North_Carolina/A02750898/2022|1990.4.a|2022-09-15            1.10%    passed     99.00%
+ 139  A/swine/Kentucky/A02636480/2022|2010.1|2022-02-07                    1.10%    passed     97.29%
+ 140  A/swine/Iowa/A02636476/2022|2010.1|2022-02-07                        1.10%    passed     99.59%
+ 141  A/swine/Iowa/A02750881/2022|1990.4.a|2022-09-09                      1.10%    passed     93.02%
+ 142  A/swine/Kentucky/A02636479/2022|2010.1|2022-02-07                    1.10%    passed     97.29%
+ 143  A/swine/Iowa/A02636481/2022|2010.1|2022-02-10                        1.10%    passed     98.58%
+ 144  A/swine/Iowa/A02636495/2022|2010.1|2022-02-16                        1.10%    passed     99.97%
+ 145  A/swine/Iowa/A02636490/2022|1990.4.a|2022-02-14                      1.10%    passed     98.84%
+ 146  A/swine/Indiana/A02636487/2022|2010.2|2022-02-10                     1.10%    passed     93.41%
+ 147  A/swine/Pennsylvania/A02751232/2022|1990.4.a|2022-11-15              1.10%    passed     97.83%
+ 148  A/swine/Pennsylvania/A02751233/2022|2010.1|2022-11-17                1.10%    passed     99.41%
+ 149  A/swine/Iowa/A02861504/2023|1990.4.a|2023-05-30                      1.10%    passed     97.67%
+ 150  A/swine/Iowa/A02751269/2022|1990.4.a|2022-11-21                      1.10%    passed     97.47%
+ 151  A/swine/Missouri/A02751263/2022|2010.1|2022-11-22                    1.10%    passed     99.74%
+ 152  A/swine/Iowa/A02861511/2023|2010.1|2023-05-17                        1.10%    passed     99.23%
+ 153  A/swine/Iowa/A02751258/2022|2010.1|2022-11-18                        1.10%    passed     99.65%
+ 154  A/swine/Iowa/A02751238/2022|2010.1|2022-11-11                        1.10%    passed     99.35%
+ 155  A/swine/Iowa/A02861561/2023|2010.1|2023-06-07                        1.10%    passed     99.74%
+ 156  A/swine/Illinois/A02751241/2022|2010.1|2022-11-11                    1.10%    passed     96.02%
+ 157  A/swine/Iowa/A02861558/2023|2010.1|2023-06-07                        1.16%    passed     99.76%
+ 158  A/swine/Iowa/A02751239/2022|2010.1|2022-11-14                        1.10%    passed     99.17%
+ 159  A/swine/Kansas/A02751267/2022|1990.4.b1|2022-11-16                   1.10%    passed     72.23%
+ 160  A/swine/Nebraska/A02751253/2022|1990.4.b1|2022-11-17                 1.10%    passed     70.58%
+ 161  A/swine/Iowa/A02861567/2023|1990.4.a|2023-06-08                      1.10%    passed     97.67%
+ 162  A/swine/Iowa/A02861565/2023|1990.4.a|2023-06-07                      1.10%    passed     97.67%
+ 163  A/swine/Illinois/A02751264/2022|2010.1|2022-11-17                    1.10%    passed     95.47%
+ 164  A/swine/Iowa/A02751247/2022|2010.1|2022-11-12                        1.10%    passed     99.17%
+ 165  A/swine/Iowa/A02861611/2023|2010.1|2023-06-27                        1.10%    passed     98.84%
+ 166  A/swine/Iowa/A02861608/2023|1990.4.a|2023-06-26                      1.10%    passed     98.69%
+ 167  A/swine/Iowa/A02861607/2023|2010.1|2023-06-26                        1.10%    passed     99.19%
+ 168  A/swine/Iowa/A02861512/2023|2010.1|2023-05-17                        1.10%    passed     99.72%
+ 169  A/swine/Iowa/A02861585/2023|1990.4.a|2023-06-14                      1.10%    passed     98.31%
+ 170  A/swine/Illinois/A02751389/2022|2010.1|2022-12-06                    1.10%    passed     99.74%
+ 171  A/swine/Minnesota/A02861557/2023|2010.1|2023-06-06                   1.10%    passed     99.67%
+ 172  A/swine/Iowa/A02751402/2022|2010.1|2022-12-12                        1.10%    passed     99.84%
+ 173  A/swine/South_Dakota/A02861603/2023|2010.1|2023-06-21                1.10%    passed     83.00%
+ 174  A/swine/Iowa/A02861505/2023|2010.1|2023-05-11                        1.10%    passed     99.41%
+ 175  A/swine/Iowa/A02861530/2023|1990.4.a|2023-05-15                      1.10%    passed     98.03%
+ 176  A/swine/Iowa/A02751311/2022|2010.1|2022-11-29                        1.10%    passed     97.59%
+ 177  A/swine/Ohio/A02751295/2022|2010.1|2022-12-05                        1.10%    passed     96.37%
+ 178  A/swine/Illinois/A02861596/2023|2010.1|2023-06-21                    1.10%    passed     99.08%
+ 179  A/swine/Iowa/A02861522/2023|2010.1|2023-05-23                        1.10%    passed     99.41%
+ 180  A/swine/Illinois/A02861584/2023|2010.1|2023-06-13                    1.10%    passed     97.62%
+ 181  A/swine/Iowa/A02861531/2023|2010.1|2023-05-18                        1.10%    passed     99.67%
+ 182  A/swine/Minnesota/A02751275/2022|2010.1|2022-11-18                   1.10%    passed     94.32%
+ 183  A/swine/Iowa/A02861497/2023|1990.4.a|2023-06-08                      1.10%    passed     95.41%
+ 184  A/swine/Indiana/A02861589/2023|2010.2|2023-06-15                     1.10%    passed     98.09%
+ 185  A/swine/Illinois/A02751320/2022|2010.1|2022-12-02                    1.10%    passed     99.74%
+ 186  A/swine/North_Carolina/A02758610/2023|Other-Human-2020|2023-05-22    1.10%    passed     86.92%
+ 187  A/swine/North_Carolina/A02751294/2022|1990.4.a|2022-11-30            1.10%    passed     97.83%
+ 188  A/swine/Illinois/A02751274/2022|1990.4.a|2022-11-22                  1.10%    passed     98.28%
+ 189  A/swine/Iowa/A02751293/2022|1990.4.a|2022-11-29                      1.10%    passed     98.31%
+ 190  A/swine/Pennsylvania/A02751296/2022|1990.4.a|2022-12-06              1.10%    passed     97.07%
+ 191  A/swine/Iowa/A02751309/2022|2010.1|2022-11-23                        1.10%    passed     99.75%
+ 192  A/swine/Ohio/A02751314/2022|2010.1|2022-11-30                        1.10%    passed     99.20%
+ 193  A/swine/Iowa/A02751305/2022|1990.4.a|2022-11-22                      1.10%    passed     97.34%
+ 194  A/swine/Ohio/A02636456/2022|1990.4.a|2022-02-01                      1.10%    passed     95.18%
+ 195  A/swine/Iowa/A02750869/2022|2010.1|2022-09-08                        1.10%    passed     96.10%
+ 196  A/swine/Iowa/A02750879/2022|2010.1|2022-09-09                        1.10%    passed     95.54%
+ 197  A/swine/North_Carolina/A02751329/2022|Other-Human|2022-12-05         1.10%    passed     86.92%
+ 198  A/swine/Texas/A02711861/2022|2010.1|2022-08-04                       1.10%    passed     99.74%
+ 199  A/swine/Oklahoma/A02712149/2022|2010.1|2022-09-09                    1.16%    passed     93.51%
+ 200  A/swine/North_Carolina/A02751394/2022|2010.1|2022-12-09              1.10%    passed     99.55%
+ 201  A/swine/Oklahoma/A02712158/2022|1990.4.b1|2022-09-30                 1.10%    passed     69.85%
+ 202  A/swine/Texas/A02711858/2022|2010.1|2022-07-29                       1.10%    passed     99.85%
+ 203  A/swine/Oklahoma/A02712150/2022|2010.1|2022-09-09                    1.10%    passed     96.19%
+ 204  A/swine/Iowa/A02636596/2022|1990.4.a|2022-03-22                      1.10%    passed     93.79%
+ 205  A/swine/Kansas/A02712156/2022|1990.4.a|2022-09-29                    1.10%    passed     97.96%
+ 206  A/swine/Iowa/A02711862/2022|1990.4.a|2022-08-11                      1.10%    passed     98.58%
+ 207  A/swine/Texas/A02711871/2022|2010.1|2022-09-08                       1.10%    passed     99.61%
+ 208  A/swine/Iowa/A02636454/2022|2010.1|2022-01-31                        1.10%    passed     99.83%
+ 209  A/swine/Iowa/A02636448/2022|2010.1|2022-01-28                        1.10%    passed     99.34%
+ 210  A/swine/Oklahoma/A02712154/2022|2010.1|2022-09-21                    1.10%    passed     98.51%
+ 211  A/swine/Minnesota/A02711864/2022|2010.1|2022-08-17                   1.10%    passed     99.34%
+ 212  A/swine/Iowa/A02751392/2022|1990.4.a|2022-12-08                      1.10%    passed     99.46%
+ 213  A/swine/North_Carolina/A02712155/2022|1990.4.a|2022-09-27            1.10%    passed     99.20%
+ 214  A/swine/Missouri/A02636458/2022|2010.1|2022-02-02                    1.10%    passed     99.92%
+ 215  A/swine/Ohio/A02751413/2022|2010.2|2022-12-15                        1.10%    passed     96.72%
+ 216  A/swine/North_Carolina/A02750868/2022|1990.4.a|2022-09-07            1.10%    passed     98.72%
+ 217  A/swine/Missouri/A02524408/2023|Other-Human-2020|2023-01-13          1.10%    passed     89.88%
+ 218  A/swine/Illinois/A02758601/2023|Other-Human-2020|2023-01-26          1.10%    passed     91.00%
+ 219  A/swine/Iowa/A02750861/2022|1990.4.a|2022-09-01                      1.10%    passed     98.74%
+ 220  A/swine/Pennsylvania/A02750862/2022|1990.4.a|2022-09-02              1.10%    passed     95.81%
+ 221  A/swine/Iowa/A02751412/2022|1990.4.a|2022-12-15                      1.10%    passed     98.33%
+ 222  A/swine/Iowa/A02750612/2022|2010.1|2022-05-19                        1.10%    passed     99.49%
+ 223  A/swine/North_Carolina/A02751500/2023|Other-Human|2023-01-09         1.10%    passed     87.60%
+ 224  A/swine/Illinois/A02750848/2022|1990.4.a|2022-08-30                  1.16%    passed     92.15%
+ 225  A/swine/Pennsylvania/A02758600/2023|Other-Human-2020|2023-01-19      1.10%    passed     90.18%
+ 226  A/swine/Iowa/A02636593/2022|1990.4.a|2022-03-31                      1.10%    passed     98.69%
+ 227  A/swine/Iowa/A02636597/2022|2010.1|2022-03-22                        1.10%    passed     99.86%
+ 228  A/swine/Texas/A02711849/2022|2010.1|2022-06-22                       1.10%    passed     99.80%
+ 229  A/swine/Iowa/A02710700/2022|2010.1|2022-05-30                        1.16%    passed     98.44%
+ 230  A/swine/Iowa/A02711854/2022|1990.4.a|2022-07-11                      1.10%    passed     96.88%
+ 231  A/swine/Iowa/A02861232/2023|2010.1|2023-02-23                        1.10%    passed     98.58%
+ 232  A/swine/Iowa/A02978481/2023|1990.4.a|2023-05-01                      1.16%    passed     96.64%
+ 233  A/swine/Kansas/A02978467/2023|2010.1|2023-04-07                      1.22%    passed     99.26%
+ 234  A/swine/Kansas/A02978469/2023|1990.4.b1|2023-04-07                   1.10%    passed     86.68%
+ 235  A/swine/Minnesota/A02751576/2023|2010.1|2023-02-13                   1.10%    passed     99.67%
+ 236  A/swine/Kansas/A02978470/2023|1990.4.b1|2023-04-07                   1.16%    passed     71.19%
+ 237  A/swine/Kansas/A02978471/2023|2010.1|2023-04-07                      1.10%    passed     99.63%
+ 238  A/swine/Indiana/A02751592/2023|2010.1|2023-02-14                     1.10%    passed     99.57%
+ 239  A/swine/Pennsylvania/A02751588/2023|1990.4.a|2023-02-13              1.34%    passed     97.54%
+ 240  A/swine/Indiana/A02758604/2023|Other-Human-2020|2023-02-17           1.10%    passed     91.01%
+ 241  A/swine/Iowa/A02751573/2023|2010.1|2023-02-10                        1.10%    passed     99.58%
+ 242  A/swine/Missouri/A02758605/2023|Other-Human-2020|2023-02-07          1.10%    passed     91.40%
+ 243  A/swine/North_Carolina/A02861257/2023|1990.4.a|2023-02-14            1.10%    passed     96.82%
+ 244  A/swine/Iowa/A02751597/2023|1990.4.a|2023-02-16                      1.10%    passed     99.03%
+ 245  A/swine/Nebraska/A02246909/2021|2010.1|2021-12-29                    1.10%    passed     95.99%
+ 246  A/swine/Minnesota/A02751580/2023|2010.1|2023-02-10                   1.10%    passed     90.84%
+ 247  A/swine/Iowa/A02750687/2022|1990.4.a|2022-06-30                      1.10%    passed     95.88%
+ 248  A/swine/Iowa/A02750684/2022|1990.4.a|2022-06-30                      1.10%    passed     98.06%
+ 249  A/swine/Iowa/A02750686/2022|2010.1|2022-07-01                        1.10%    passed     99.92%
+ 250  A/swine/Ohio/A02861384/2023|2010.1|2023-04-14                        1.10%    passed     99.53%
+ 251  A/swine/Pennsylvania/A02636531/2022|1990.4.a|2022-02-28              1.10%    passed     98.69%
+ 252  A/swine/Iowa/A02636485/2022|1990.4.a|2022-02-10                      1.10%    passed     99.35%
+ 253  A/swine/Iowa/A02750771/2022|1990.4.a|2022-08-09                      1.10%    passed     97.59%
+ 254  A/swine/Iowa/A02750756/2022|2010.1|2022-08-02                        1.10%    passed     98.95%
+ 255  A/swine/Iowa/A02636538/2022|1990.4.a|2022-02-25                      1.10%    passed     97.15%
+ 256  A/swine/Ohio/A02636535/2022|1990.4.a|2022-02-23                      1.10%    passed     95.00%
+ 257  A/swine/Missouri/A02750913/2022|2010.1|2022-09-21                    1.10%    passed     99.84%
+ 258  A/swine/Iowa/A02750942/2022|1990.4.a|2022-09-29                      1.10%    passed     98.02%
+ 259  A/swine/Illinois/A02750776/2022|1990.4.a|2022-08-16                  1.10%    passed     96.03%
+ 260  A/swine/Illinois/A02750774/2022|1990.4.a|2022-08-11                  1.10%    passed     90.63%
+ 261  A/swine/Illinois/A02861392/2023|2010.1|2023-04-17                    1.22%    passed     99.28%
+ 262  A/swine/Iowa/A02750768/2022|2010.1|2022-08-08                        1.10%    passed     99.93%
+ 263  A/swine/Indiana/A02750772/2022|2010.2|2022-08-05                     1.10%    passed     93.99%
+ 264  A/swine/Oklahoma/A02711828/2022|2010.1|2022-05-06                    1.22%    passed     99.54%
+ 265  A/swine/Minnesota/A02711805/2022|2010.1|2022-04-14                   1.10%    passed     98.81%
+ 266  A/swine/Minnesota/A02711799/2022|2010.1|2022-03-25                   1.10%    passed     99.55%
+ 267  A/swine/Texas/A02711823/2022|2010.1|2022-05-06                       1.10%    passed     98.78%
+ 268  A/swine/Iowa/A02636341/2021|2010.1|2021-12-13                        1.16%    passed     98.62%
+ 269  A/swine/North_Carolina/A02636343/2021|1990.4.a|2021-12-13            1.16%    passed     94.41%
+ 270  A/swine/Iowa/A02636332/2022|1990.4.a|2022-01-11                      1.10%    passed     98.78%
+ 271  A/swine/Nebraska/A02750644/2022|2010.1|2022-06-13                    1.10%    passed     97.18%
+ 272  A/swine/Indiana/A02750948/2022|2010.2|2022-09-28                     1.10%    passed     94.85%
+ 273  A/swine/Missouri/A02861839/2023|2010.1|2023-09-26                    1.10%    passed     97.40%
+ 274  A/swine/North_Carolina/A02861307/2023|1990.4.a|2023-03-21            1.10%    passed     99.50%
+ 275  A/swine/Iowa/A02861327/2023|2010.1|2023-03-23                        1.10%    passed     99.84%
+ 276  A/swine/Iowa/A02711711/2022|1990.4.a|2022-03-17                      1.10%    passed     96.92%
+ 277  A/swine/Kansas/A02711802/2022|2010.1|2022-04-07                      1.10%    passed     97.81%
+ 278  A/swine/Michigan/A02780680/2023|1990.4.a|2023-07-15                  1.10%    passed     93.92%
+ 279  A/swine/Michigan/A02780682/2023|1990.4.a|2023-07-15                  1.10%    passed     93.02%
+ 280  A/swine/Iowa/A02750929/2022|2010.1|2022-09-21                        1.10%    passed     99.50%
+ 281  A/swine/Minnesota/A02711803/2022|2010.1|2022-04-08                   1.10%    passed     99.55%
+ 282  A/swine/Iowa/A02861344/2023|2010.1|2023-03-28                        1.10%    passed     99.18%
+ 283  A/swine/North_Carolina/A02751184/2022|Other-Human|2022-11-07         1.10%    passed     87.60%
+ 284  A/swine/Minnesota/A02711696/2022|1990.4.a|2022-02-07                 1.16%    passed     99.72%
+ 285  A/swine/Illinois/A02861340/2023|2010.1|2023-03-27                    1.16%    passed     97.52%
+ 286  A/swine/North_Carolina/A02711714/2022|1990.4.a|2022-03-30            1.10%    passed     96.03%
+ 287  A/swine/Michigan/A02780685/2023|1990.4.a|2023-07-15                  1.10%    passed     93.02%
+ 288  A/swine/Iowa/A02861343/2023|2010.1|2023-03-28                        1.16%    passed     99.78%
+ 289  A/swine/Iowa/A02750928/2022|2010.1|2022-09-21                        1.10%    passed     99.84%
+ 290  A/swine/Ohio/A02750648/2022|2010.1|2022-06-09                        1.10%    passed     97.08%
+ 291  A/swine/Iowa/A02636299/2021|1990.4.a|2021-10-01                      1.10%    passed     97.88%
+ 292  A/swine/Indiana/A02750649/2022|2010.1|2022-06-10                     1.10%    passed     99.92%
+ 293  A/swine/Missouri/A02636459/2022|2010.1|2022-02-02                    1.10%    passed     99.83%
+ 294  A/swine/Minnesota/A02636470/2022|1990.4.a|2022-02-04                 1.10%    passed     97.77%
+ 295  A/swine/Ohio/A02636432/2022|2010.2|2022-01-20                        1.10%    passed     98.54%
+ 296  A/swine/Iowa/A02636431/2022|1990.4.a|2022-01-21                      1.10%    passed     96.34%
+ 297  A/swine/Illinois/A02751529/2023|2010.1|2023-01-30                    1.10%    passed     99.20%
+ 298  A/swine/Iowa/A02750908/2022|2010.1|2022-09-20                        1.10%    passed     99.84%
+ 299  A/swine/North_Carolina/A02861306/2023|1990.4.a|2023-03-21            1.10%    passed     99.92%
+ 300  A/swine/Iowa/A02751537/2023|2010.1|2023-01-31                        1.10%    passed     99.40%
+ 301  A/swine/Iowa/A02750916/2022|1990.4.a|2022-09-23                      1.10%    passed     98.23%
+ 302  A/swine/Iowa/A02750915/2022|2010.1|2022-09-23                        1.22%    passed     99.81%
+ 303  A/swine/Iowa/A02750910/2022|1990.4.a|2022-09-21                      1.22%    passed     98.60%
+ 304  A/swine/Iowa/A02750911/2022|2010.1|2022-09-21                        1.10%    passed     99.84%
+ 305  A/swine/Iowa/A02750912/2022|1990.4|2022-09-21                        1.10%    passed     95.41%
+ 306  A/swine/North_Carolina/A02751517/2023|1990.4.a|2023-01-23            1.10%    passed     99.54%
+ 307  A/swine/Iowa/A02711712/2022|2010.1|2022-03-21                        1.10%    passed     98.85%
+ 308  A/swine/Oklahoma/A02712638/2022|2010.1|2022-12-21                    1.10%    passed     89.80%
+ 309  A/swine/Indiana/A02750906/2022|2010.2|2022-10-07                     1.10%    passed     97.51%
+ 310  A/swine/Minnesota/A02711797/2022|1990.4|2022-03-22                   1.45%    passed     95.77%
+ 311  A/swine/Ohio/A02751564/2023|2010.1|2023-02-07                        1.10%    passed     99.67%
+ 312  A/swine/Iowa/A02750914/2022|2010.1|2022-09-21                        1.10%    passed     99.67%
+ 313  A/swine/Iowa/A02750920/2022|2010.1|2022-09-20                        1.10%    passed     99.84%
+ 314  A/swine/Iowa/A02750654/2022|2010.1|2022-06-15                        1.10%    passed     99.81%
+ 315  A/swine/Pennsylvania/A02751501/2023|2010.1|2023-01-24                1.10%    passed     99.76%
+ 316  A/swine/Minnesota/A02978435/2023|1990.4.a|2023-02-20                 1.10%    passed     98.28%
+ 317  A/swine/Iowa/A02751532/2023|1990.4.a|2023-01-30                      1.16%    passed     98.96%
+ 318  A/swine/Ohio/A02751381/2023|2010.1|2023-01-12                        1.10%    passed     98.59%
+ 319  A/swine/Illinois/A02751420/2022|1990.4.a|2022-12-19                  1.10%    passed     89.97%
+ 320  A/swine/Kansas/A02978430/2023|2010.1|2023-02-10                      1.10%    passed     98.17%
+ 321  A/swine/Iowa/A02751516/2023|2010.1|2023-01-23                        1.10%    passed     99.30%
+ 322  A/swine/Ohio/A02751431/2022|2010.1|2022-12-22                        1.10%    passed     99.74%
+ 323  A/swine/Iowa/A02978439/2023|2010.1|2023-02-27                        1.28%    passed     98.71%
+ 324  A/swine/Minnesota/A02712642/2023|1990.4.a|2023-01-04                 1.22%    passed     93.96%
+ 325  A/swine/Iowa/A02751422/2022||2022-12-20                              1.10%    passed     99.17%
+ 326  A/swine/Iowa/A02978440/2023|1990.4.a|2023-02-28                      1.10%    passed     97.88%
+ 327  A/swine/Iowa/A02751427/2022|2010.1|2022-12-20                        1.10%    passed     97.17%
+ 328  A/swine/Iowa/A02636493/2022|1990.4.a|2022-02-15                      1.10%    passed     99.15%
+ 329  A/swine/Minnesota/A02712165/2022|1990.4.a|2022-10-05                 1.10%    passed     98.81%
+ 330  A/swine/Minnesota/A02636519/2022|1990.4.i|2022-02-23                 1.10%    passed     56.74%
+ 331  A/swine/Minnesota/A02712620/2022|1990.4.a|2022-11-11                 1.10%    passed     97.95%
+ 332  A/swine/Indiana/A02636520/2022|1990.4.a|2022-02-22                   1.10%    passed     95.06%
+ 333  A/swine/Indiana/A02636512/2022|2010.2|2022-02-21                     1.10%    passed     98.63%
+ 334  A/swine/Iowa/A02636351/2022|2010.1|2022-01-03                        1.10%    passed     99.59%
+ 335  A/swine/Indiana/A02636521/2022|2010.2|2022-02-23                     1.10%    passed     95.22%
+ 336  A/swine/Iowa/A02750658/2022|2010.1|2022-06-21                        1.10%    passed     99.70%
+ 337  A/swine/Indiana/A02636368/2022|1990.4.a|2022-01-10                   1.10%    passed     99.35%
+ 338  A/swine/Illinois/A02751114/2022|1990.4.a|2022-10-27                  1.10%    passed     92.31%
+ 339  A/swine/Iowa/A02636649/2022|2010.1|2022-04-20                        1.10%    passed     99.38%
+ 340  A/swine/Illinois/A02751102/2022|1990.4.a|2022-10-25                  1.10%    passed     92.31%
+ 341  A/swine/Iowa/A02636384/2022|2010.1|2022-01-13                        1.10%    passed     99.19%
+ 342  A/swine/Illinois/A02861443/2023|2010.1|2023-04-28                    1.10%    passed     98.82%
+ 343  A/swine/Iowa/A02751096/2022|2010.1|2022-10-24                        1.10%    passed     99.68%
+ 344  A/swine/Iowa/A02636382/2022|2010.1|2022-01-12                        1.40%    passed     96.40%
+ 345  A/swine/Missouri/A02751055/2022|2010.1|2022-10-19                    1.10%    passed     99.38%
+ 346  A/swine/Illinois/A02861426/2023|1990.4.b2|2023-04-25                 1.10%    passed     97.10%
+ 347  A/swine/Iowa/A02751073/2022|1990.4.a|2022-10-20                      1.10%    passed     95.87%
+ 348  A/swine/Illinois/A02861427/2023|2010.1|2023-04-24                    1.10%    passed     99.55%
+ 349  A/swine/Kansas/A02751115/2022|1990.4.b1|2022-10-28                   1.16%    passed     74.39%
+ 350  A/swine/Pennsylvania/A02636380/2022|1990.4.a|2022-01-12              1.10%    passed     97.94%
+ 351  A/swine/Iowa/A02751056/2022|2010.1|2022-10-20                        1.10%    passed     99.84%
+ 352  A/swine/Indiana/A02636354/2022|2010.1|2022-01-03                     1.10%    passed     97.88%
+ 353  A/swine/Indiana/A02751046/2022|2010.1|2022-10-18                     1.16%    passed     99.02%
+ 354  A/swine/Iowa/A02636612/2022|1990.4.a|2022-04-04                      1.10%    passed     97.38%
+ 355  A/swine/Iowa/A02636647/2022|1990.4.a|2022-04-20                      1.10%    passed     98.24%
+ 356  A/swine/Iowa/A02751104/2022|1990.4.a|2022-10-27                      1.10%    passed     97.11%
+ 357  A/swine/Ohio/A02751108/2022|1990.4.a|2022-10-26                      1.10%    passed     98.69%
+ 358  A/swine/Ohio/A02861391/2023|2010.2|2023-04-18                        1.10%    passed     96.29%
+ 359  A/swine/Iowa/A02751065/2022|2010.1|2022-10-20                        1.10%    passed     88.87%
+ 360  A/swine/Iowa/A02751051/2022|1990.4.a|2022-10-18                      1.10%    passed     97.92%
+ 361  A/swine/Pennsylvania/A02636614/2022|1990.4.a|2022-03-30              1.10%    passed     98.79%
+ 362  A/swine/Iowa/A02751111/2022|2010.1|2022-10-27                        1.10%    passed     99.41%
+ 363  A/swine/Ohio/A02751015/2022|2010.1|2022-10-18                        1.10%    passed     97.07%
+ 364  A/swine/Iowa/A02751060/2022|2010.1|2022-10-20                        1.10%    passed     99.59%
+ 365  A/swine/Illinois/A02636634/2022|1990.4.a|2022-04-12                  1.10%    passed     98.28%
+ 366  A/swine/Iowa/A02751041/2022|1990.4.a|2022-10-14                      1.10%    passed     98.19%
+ 367  A/swine/Nebraska/A02861435/2023|2010.1|2023-04-25                    1.10%    passed     93.14%
+ 368  A/swine/Missouri/A02751007/2022|2010.1|2022-10-11                    1.10%    passed     98.29%
+ 369  A/swine/Ohio/A02751099/2022|2010.1|2022-10-25                        1.16%    passed     99.82%
+ 370  A/swine/Iowa/A02751136/2022|2010.1|2022-10-28                        1.10%    passed     99.82%
+ 371  A/swine/Missouri/A02751137/2022|2010.1|2022-11-01                    1.10%    passed     99.68%
+ 372  A/swine/Nebraska/A02751119/2022|2010.1|2022-10-26                    1.10%    passed     98.08%
+ 373  A/swine/Ohio/A02751068/2022|2010.1|2022-10-18                        1.10%    passed     97.07%
+ 374  A/swine/Kansas/A02750668/2022|1990.4.b1|2022-07-05                   1.10%    passed     76.21%
+ 375  A/swine/Ohio/A02751067/2022|2010.1|2022-10-18                        1.10%    passed     97.07%
+ 376  A/swine/Iowa/A02751012/2022|1990.4.a|2022-10-12                      1.10%    passed     97.03%
+ 377  A/swine/Iowa/A02861433/2023|2010.1|2023-04-25                        1.10%    passed     98.58%
+ 378  A/swine/Iowa/A02751094/2022|1990.4|2022-10-25                        1.10%    passed     93.40%
+ 379  A/swine/Iowa/A02751052/2022|2010.1|2022-10-18                        1.10%    passed     99.86%
+ 380  A/swine/Iowa/A02751036/2022|2010.1|2022-10-14                        1.10%    passed     99.60%
+ 381  A/swine/Indiana/A02636492/2022|2010.2|2022-02-14                     1.10%    passed     99.17%
+ 382  A/swine/Indiana/A02750704/2022|2010.2|2022-07-07                     1.10%    passed     91.96%
+ 383  A/swine/Iowa/A02750700/2022|1990.4.a|2022-07-07                      1.10%    passed     98.04%
+ 384  A/swine/Pennsylvania/A02750718/2022|1990.4.a|2022-07-13              1.10%    passed     99.26%
+ 385  A/swine/Iowa/A02750693/2022|2010.1|2022-07-06                        1.10%    passed     99.59%
+ 386  A/swine/Iowa/A02750712/2022|1990.4.a|2022-07-15                      1.10%    passed     98.21%
+ 387  A/swine/Iowa/A02750695/2022|2010.1|2022-07-06                        1.10%    passed     99.39%
+ 388  A/swine/Iowa/A02750697/2022|2010.1|2022-07-07                        1.10%    passed     99.58%
+ 389  A/swine/North_Carolina/A02750694/2022|1990.4.a|2022-06-30            1.10%    passed     98.59%
+ 390  A/swine/Iowa/A02750719/2022|1990.4.a|2022-07-16                      1.10%    passed     98.27%
+ 391  A/swine/Iowa/A02750709/2022|2010.1|2022-07-13                        1.10%    passed     99.50%
+ 392  A/swine/North_Carolina/A02750710/2022|1990.4.a|2022-07-11            1.10%    passed     97.46%
+ 393  A/swine/Iowa/A02750720/2022|2010.1|2022-07-19                        1.10%    passed     99.08%
+ 394  A/swine/Iowa/A02861422/2023|2010.1|2023-04-24                        1.10%    passed     99.57%
+ 395  A/swine/Oklahoma/A02248047/2021|2010.1|2021-12-02                    1.10%    passed     99.02%
+ 396  A/swine/Texas/A02701692/2021|2010.1|2021-11-24                       1.10%    passed     99.59%
+ 397  A/swine/Texas/A02246988/2021|2010.1|2021-11-04                       1.10%    passed     99.68%
+ 398  A/swine/Texas/A02246992/2021|2010.1|2021-11-11                       1.28%    passed     99.73%
+ 399  A/swine/Texas/A02701693/2021|2010.1|2021-11-30                       1.16%    passed     99.63%
+ 400  A/swine/Ohio/A02685090/2022|2010.2|2022-12-27                        1.10%    passed     97.42%
+ 401  A/swine/Texas/A02246995/2021|2010.1|2021-11-16                       1.16%    passed     99.50%
+ 402  A/swine/Texas/A02246991/2021|2010.1|2021-11-11                       1.10%    passed     99.28%
+ 403  A/swine/Utah/A02861636/2023|2010.1|2023-07-06                        1.10%    passed     78.61%
+ 404  A/swine/Iowa/A02248046/2021|1990.4.a|2021-12-01                      1.10%    passed     96.81%
+ 405  A/swine/Michigan/A02246908/2021|1990.4.a|2021-12-30                  1.10%    passed     98.79%
+ 406  A/swine/North_Carolina/A02861348/2023|1990.4.a|2023-03-31            1.16%    passed     98.53%
+ 407  A/swine/Nebraska/A02246900/2021|2010.1|2021-12-03                    1.16%    passed     97.26%
+ 408  A/swine/Ohio/A02685047/2023|2010.2|2023-02-27                        1.10%    passed     98.42%
+ 409  A/swine/Ohio/A02685087/2022|2010.2|2022-12-13                        1.10%    passed     98.44%
+ 410  A/swine/Missouri/A02861471/2023|2010.1|2023-05-03                    1.10%    passed     97.39%
+ 411  A/swine/Texas/A02711824/2022|2010.1|2022-05-06                       1.10%    passed     98.46%
+ 412  A/swine/Minnesota/A02711825/2022|2010.1|2022-05-09                   1.10%    passed     98.81%
+ 413  A/swine/Kansas/A02861449/2023|1990.4.b1|2023-05-03                   1.10%    passed     97.46%
+ 414  A/swine/Iowa/A02861484/2023|2010.1|2023-05-10                        1.10%    passed     99.83%
+ 415  A/swine/Iowa/A02861477/2023|2010.1|2023-05-04                        1.10%    passed     99.83%
+ 416  A/swine/North_Carolina/A02711812/2022|1990.4.a|2022-04-27            1.10%    passed     98.21%
+ 417  A/swine/Minnesota/A02711811/2022|2010.1|2022-04-22                   1.10%    passed     99.00%
+ 418  A/swine/Iowa/A02750628/2022|2010.1|2022-05-25                        1.10%    passed     99.94%
+ 419  A/swine/Arkansas/A02861470/2023|2010.2|2023-05-03                    1.10%    passed     98.95%
+ 420  A/swine/Missouri/A02750643/2022|1990.4.a|2022-06-10                  1.10%    passed     97.90%
+ 421  A/swine/Iowa/A02750626/2022|2010.1|2022-05-23                        1.10%    passed     99.65%
+ 422  A/swine/Minnesota/A02246902/2021|2010.1|2021-12-15                   1.16%    passed     93.22%
+ 423  A/swine/Indiana/A02750638/2022|1990.4.a|2022-06-08                   1.10%    passed     99.34%
+ 424  A/swine/Indiana/A02750620/2022|1990.4.a|2022-05-27                   1.10%    passed     99.11%
+ 425  A/swine/Iowa/A02246903/2021|2010.1|2021-12-14                        1.10%    passed     95.99%
+ 426  A/swine/Pennsylvania/A02750641/2022|1990.4.a|2022-06-14              1.10%    passed     99.67%
+ 427  A/swine/Minnesota/A02246907/2021|1990.4.a|2021-12-29                 1.10%    passed     99.29%
+ 428  A/swine/Kansas/A02978479/2023|2010.1|2023-04-24                      1.10%    passed     98.48%
+ 429  A/swine/Kansas/A02978480/2023|2010.1|2023-05-01                      1.10%    passed     99.22%
+ 430  A/swine/Kansas/A02978503/2023|2010.1|2023-05-05                      1.10%    passed     99.13%
+ 431  A/swine/Kansas/A02978504/2023|2010.1|2023-05-05                      1.10%    passed     98.85%
+ 432  A/swine/Minnesota/A02978472/2023|2010.1|2023-04-14                   1.10%    passed     99.41%
+ 433  A/swine/Iowa/A02636674/2022|2010.1|2022-05-09                        1.10%    passed     99.83%
+ 434  A/swine/Minnesota/A02978499/2023|2010.1|2023-05-01                   1.16%    passed     99.71%
+ 435  A/swine/North_Carolina/A02636673/2022|1990.4.a|2022-05-05            1.10%    passed     98.23%
+ 436  A/swine/Illinois/A02636676/2022|1990.4.a|2022-04-26                  1.10%    passed     96.02%
+ 437  A/swine/Minnesota/A02978501/2023|1990.4.a|2023-05-02                 1.10%    passed     99.71%
+ 438  A/swine/Oklahoma/A02978502/2023|2010.1|2023-05-04                    1.10%    passed     89.34%
+ 439  A/swine/Iowa/A02636675/2022|2010.1|2022-04-26                        1.10%    passed     99.61%
+ 440  A/swine/Iowa/A02635890/2021|1990.4.a|2021-06-10                      1.10%    passed     98.27%
+ 441  A/swine/Iowa/23TOSU0850/2023|CandidateVaccineVirus|1990.4.a|2023     0.00%    passed     91.34%
+ 442  A/swine/Iowa/C39563/2022|1990.4.a|2022-04-29                         1.10%    passed     98.03%
+ 443  A/swine/Iowa/C085066/2019|1990.4.a|2019-11-06                        1.10%    passed     98.31%
+ 444  A/swine/Iowa/C002571/2022|1990.4.a|2022-01-06                        1.10%    passed     97.88%
+ 445  HA-H3-autogenousSwineVaccine                                         1.10%    passed     99.35%
+ 446  A/Darwin/6/2021|huVaccine|2021-03-16                                 1.10%    passed     88.77%
+****  TOTAL                                                                1.12%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: A/swine/Ohio/A02751354/2022|2010.1|2022-12-27 is identical to A/swine/Ohio/A02751357/2022|2010.1|2022-12-27 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02751203/2022|1990.4.a|2022-11-08 is identical to A/swine/Iowa/A02751444/2022|1990.4.a|2022-12-27 but kept for subsequent analysis
+NOTE: A/swine/Ohio/A02751314/2022|2010.1|2022-11-30 is identical to A/swine/Ohio/A02751356/2022|2010.1|2022-12-21 but kept for subsequent analysis
+NOTE: A/swine/Ohio/A02861384/2023|2010.1|2023-04-14 is identical to A/swine/Ohio/A02751512/2023|2010.1|2023-02-02 but kept for subsequent analysis
+NOTE: A/swine/North_Carolina/A02751500/2023|Other-Human|2023-01-09 is identical to A/swine/North_Carolina/A02751333/2022|Other-Human|2022-12-13 but kept for subsequent analysis
+NOTE: A/swine/Pennsylvania/A02751232/2022|1990.4.a|2022-11-15 is identical to A/swine/North_Carolina/A02751351/2022|1990.4.a|2022-12-20 but kept for subsequent analysis
+NOTE: A/swine/Illinois/A02751114/2022|1990.4.a|2022-10-27 is identical to A/swine/Illinois/A02751170/2022|1990.4.a|2022-11-03 but kept for subsequent analysis
+NOTE: A/swine/North_Carolina/A02751394/2022|2010.1|2022-12-09 is identical to A/swine/North_Carolina/A02751477/2023|2010.1|2023-01-12 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02751422/2022||2022-12-20 is identical to A/swine/Illinois/A02751201/2022||2022-11-07 but kept for subsequent analysis
+NOTE: A/swine/Ohio/A02751431/2022|2010.1|2022-12-22 is identical to A/swine/Indiana/A02751162/2022|2010.1|2022-11-01 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02751073/2022|1990.4.a|2022-10-20 is identical to A/swine/Iowa/A02751105/2022|1990.4.a|2022-10-26 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02750709/2022|2010.1|2022-07-13 is identical to A/swine/Iowa/A02750724/2022|2010.1|2022-07-18 but kept for subsequent analysis
+NOTE: A/swine/Minnesota/A02751576/2023|2010.1|2023-02-13 is identical to A/swine/Iowa/A02751425/2022|2010.1|2022-12-08 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02636332/2022|1990.4.a|2022-01-11 is identical to A/swine/Iowa/A02636489/2022|1990.4.a|2022-02-14 but kept for subsequent analysis
+NOTE: A/swine/Kentucky/A02636479/2022|2010.1|2022-02-07 is identical to A/swine/Kentucky/A02636480/2022|2010.1|2022-02-07 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02861567/2023|1990.4.a|2023-06-08 is identical to A/swine/Iowa/A02861504/2023|1990.4.a|2023-05-30 but kept for subsequent analysis
+NOTE: A/swine/Illinois/A02751320/2022|2010.1|2022-12-02 is identical to A/swine/Illinois/A02751389/2022|2010.1|2022-12-06 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02750911/2022|2010.1|2022-09-21 is identical to A/swine/Iowa/A02751402/2022|2010.1|2022-12-12 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02861522/2023|2010.1|2023-05-23 is identical to A/swine/Iowa/A02861505/2023|2010.1|2023-05-11 but kept for subsequent analysis
+NOTE: A/swine/Minnesota/A02711825/2022|2010.1|2022-05-09 is identical to A/swine/Minnesota/A02711805/2022|2010.1|2022-04-14 but kept for subsequent analysis
+NOTE: A/swine/Minnesota/A02711803/2022|2010.1|2022-04-08 is identical to A/swine/Minnesota/A02711799/2022|2010.1|2022-03-25 but kept for subsequent analysis
+NOTE: A/swine/Michigan/A02780685/2023|1990.4.a|2023-07-15 is identical to A/swine/Michigan/A02780682/2023|1990.4.a|2023-07-15 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02750920/2022|2010.1|2022-09-20 is identical to A/swine/Iowa/A02750928/2022|2010.1|2022-09-21 but kept for subsequent analysis
+NOTE: A/swine/Ohio/A02751068/2022|2010.1|2022-10-18 is identical to A/swine/Ohio/A02751015/2022|2010.1|2022-10-18 but kept for subsequent analysis
+NOTE: A/swine/Iowa/A02861477/2023|2010.1|2023-05-04 is identical to A/swine/Iowa/A02861484/2023|2010.1|2023-05-10 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.25304 secs using 2367% CPU
+Identifying sites to remove: done in 0.00583887 secs using 552.9% CPU
+NOTE: 8 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: A/swine/Iowa/A02750896/2022|1990.4.a|2022-09-15 (identical to A/swine/Iowa/A02751444/2022|1990.4.a|2022-12-27) is ignored but added at the end
+NOTE: A/swine/Iowa/A02751269/2022|1990.4.a|2022-11-21 (identical to A/swine/Iowa/A02751444/2022|1990.4.a|2022-12-27) is ignored but added at the end
+NOTE: A/swine/North_Carolina/A02751184/2022|Other-Human|2022-11-07 (identical to A/swine/North_Carolina/A02751333/2022|Other-Human|2022-12-13) is ignored but added at the end
+NOTE: A/swine/North_Carolina/A02751294/2022|1990.4.a|2022-11-30 (identical to A/swine/North_Carolina/A02751351/2022|1990.4.a|2022-12-20) is ignored but added at the end
+NOTE: A/swine/Illinois/A02751102/2022|1990.4.a|2022-10-25 (identical to A/swine/Illinois/A02751170/2022|1990.4.a|2022-11-03) is ignored but added at the end
+NOTE: A/swine/Iowa/A02861565/2023|1990.4.a|2023-06-07 (identical to A/swine/Iowa/A02861504/2023|1990.4.a|2023-05-30) is ignored but added at the end
+NOTE: A/swine/Iowa/A02751056/2022|2010.1|2022-10-20 (identical to A/swine/Iowa/A02751402/2022|2010.1|2022-12-12) is ignored but added at the end
+NOTE: A/swine/Ohio/A02751067/2022|2010.1|2022-10-18 (identical to A/swine/Ohio/A02751015/2022|2010.1|2022-10-18) is ignored but added at the end
+Alignment was printed to case_report.aln.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to case_report.aln.uniqueseq.phy
+
+Creating fast initial parsimony tree by random order stepwise addition...
+16.250 seconds, parsimony score: 3679 (based on 952 sites)
+Measuring multi-threading efficiency up to 32 CPU cores
+Increase to 10 rounds for branch lengths
+58 trees examined
+Threads: 1 / Time: 32.266 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -136950
+Threads: 2 / Time: 20.759 sec / Speedup: 1.554 / Efficiency: 78% / LogL: -136950
+Threads: 3 / Time: 18.113 sec / Speedup: 1.781 / Efficiency: 59% / LogL: -136950
+Threads: 4 / Time: 20.989 sec / Speedup: 1.537 / Efficiency: 38% / LogL: -136950
+Determining AUTO threadcount: done in 92.1444 secs using 234.7% CPU
+BEST NUMBER OF THREADS: 3
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -24997.490
+2. Current log-likelihood: -24995.500
+3. Current log-likelihood: -24993.928
+4. Current log-likelihood: -24992.332
+5. Current log-likelihood: -24990.771
+6. Current log-likelihood: -24989.326
+7. Current log-likelihood: -24988.050
+8. Current log-likelihood: -24986.976
+Optimal log-likelihood: -24985.818
+Rate parameters:  A-C: 1.84700  A-G: 9.22601  A-T: 0.86054  C-G: 0.13338  C-T: 9.11259  G-T: 1.00000
+Base frequencies:  A: 0.341  C: 0.197  G: 0.220  T: 0.242
+Proportion of invariable sites: 0.330
+Gamma shape alpha: 1.524
+Parameters optimization took 8 rounds (0.438 sec)
+Time for fast ML tree search: 3.119 seconds
+
+NOTE: ModelFinder requires 141 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 1720 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+Akaike Information Criterion:           TVM+F+I+R4
+Corrected Akaike Information Criterion: TVM+F+R4
+Bayesian Information Criterion:         TVM+F+R4
+Best-fit model: TVM+F+R4 chosen according to BIC
+
+All model information printed to case_report.aln.model.gz
+CPU time for ModelFinder: 1033.589 seconds (0h:17m:13s)
+Wall-clock time for ModelFinder: 217.717 seconds (0h:3m:37s)
+Generating 1000 samples for ultrafast bootstrap (seed: 193696)...
+
+NOTE: 58 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -24955.227
+Optimal log-likelihood: -24955.168
+Rate parameters:  A-C: 1.85166  A-G: 9.18976  A-T: 0.85297  C-G: 0.13239  C-T: 9.18976  G-T: 1.00000
+Base frequencies:  A: 0.341  C: 0.197  G: 0.220  T: 0.242
+Site proportion and rates:  (0.506,0.084) (0.345,1.374) (0.145,3.054) (0.004,9.922)
+Parameters optimization took 1 rounds (0.362 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.267294 secs using 287.3% CPU
+Computing ML distances took 0.276659 sec (of wall-clock time) 0.785794 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.00167799 secs using 114.1% CPU
+Constructing RapidNJ tree: done in 0.0145719 secs using 241% CPU
+Computing RapidNJ tree took 0.046096 sec (of wall-clock time) 0.092812 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -25105.953
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 4.450 second
+Computing log-likelihood of 98 initial trees ... 4.352 seconds
+Current best score: -24955.168
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -24954.374
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -24952.388
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -24949.258
+Iteration 10 / LogL: -24954.186 / Time: 0h:4m:11s
+Iteration 20 / LogL: -24961.084 / Time: 0h:4m:35s
+Finish initializing candidate tree set (20)
+Current best tree score: -24949.258 / CPU time: 55.571
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 29: -24948.833
+Iteration 30 / LogL: -24950.150 / Time: 0h:4m:59s (0h:4m:38s left)
+Iteration 40 / LogL: -24987.125 / Time: 0h:5m:22s (0h:3m:58s left)
+Iteration 50 / LogL: -24981.347 / Time: 0h:5m:45s (0h:3m:26s left)
+Iteration 60 / LogL: -24976.583 / Time: 0h:6m:7s (0h:2m:54s left)
+Iteration 70 / LogL: -24949.620 / Time: 0h:6m:30s (0h:2m:27s left)
+Iteration 80 / LogL: -24952.531 / Time: 0h:6m:54s (0h:2m:2s left)
+Iteration 90 / LogL: -24948.869 / Time: 0h:7m:13s (0h:1m:34s left)
+Iteration 100 / LogL: -24948.913 / Time: 0h:7m:34s (0h:1m:9s left)
+BETTER TREE FOUND at iteration 103: -24948.824
+Iteration 110 / LogL: -24960.043 / Time: 0h:7m:58s (0h:3m:42s left)
+Iteration 120 / LogL: -24950.939 / Time: 0h:8m:22s (0h:3m:18s left)
+Iteration 130 / LogL: -24969.099 / Time: 0h:8m:44s (0h:2m:53s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 138: -24948.702
+Iteration 140 / LogL: -24948.875 / Time: 0h:9m:9s (0h:3m:53s left)
+Iteration 150 / LogL: -25009.677 / Time: 0h:9m:30s (0h:3m:28s left)
+Iteration 160 / LogL: -24948.908 / Time: 0h:9m:52s (0h:3m:4s left)
+Iteration 170 / LogL: -24981.848 / Time: 0h:10m:18s (0h:2m:41s left)
+Iteration 180 / LogL: -24948.945 / Time: 0h:10m:41s (0h:2m:17s left)
+Iteration 190 / LogL: -24948.737 / Time: 0h:11m:4s (0h:1m:53s left)
+Iteration 200 / LogL: -24948.770 / Time: 0h:11m:24s (0h:1m:29s left)
+Iteration 210 / LogL: -24948.819 / Time: 0h:11m:48s (0h:1m:5s left)
+Iteration 220 / LogL: -24949.053 / Time: 0h:12m:9s (0h:0m:42s left)
+Iteration 230 / LogL: -24951.812 / Time: 0h:12m:31s (0h:0m:18s left)
+Refining ufboot trees with NNI 1 branch...
+100 samples done
+200 samples done
+300 samples done
+400 samples done
+500 samples done
+600 samples done
+700 samples done
+800 samples done
+900 samples done
+1000 samples done
+Total 1000 ufboot trees refined
+TREE SEARCH COMPLETED AFTER 239 ITERATIONS / Time: 0h:16m:54s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -24948.702
+2. Current log-likelihood: -24948.680
+3. Current log-likelihood: -24948.650
+4. Current log-likelihood: -24948.621
+5. Current log-likelihood: -24948.602
+6. Current log-likelihood: -24948.583
+7. Current log-likelihood: -24948.558
+8. Current log-likelihood: -24948.543
+9. Current log-likelihood: -24948.528
+10. Current log-likelihood: -24948.514
+11. Current log-likelihood: -24948.501
+12. Current log-likelihood: -24948.487
+13. Current log-likelihood: -24948.474
+14. Current log-likelihood: -24948.462
+15. Current log-likelihood: -24948.450
+16. Current log-likelihood: -24948.438
+17. Current log-likelihood: -24948.426
+18. Current log-likelihood: -24948.415
+19. Current log-likelihood: -24948.404
+20. Current log-likelihood: -24948.393
+21. Current log-likelihood: -24948.383
+22. Current log-likelihood: -24948.372
+Optimal log-likelihood: -24948.357
+Rate parameters:  A-C: 1.84527  A-G: 9.19118  A-T: 0.84976  C-G: 0.13216  C-T: 9.19118  G-T: 1.00000
+Base frequencies:  A: 0.341  C: 0.197  G: 0.220  T: 0.242
+Site proportion and rates:  (0.501,0.078) (0.352,1.359) (0.144,3.091) (0.003,10.771)
+Parameters optimization took 22 rounds (5.842 sec)
+BEST SCORE FOUND : -24948.357
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.356 > -24948.357
+Alternative NNI shows better log-likelihood -24948.356 > -24948.357
+Alternative NNI shows better log-likelihood -24948.356 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.356 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+Alternative NNI shows better log-likelihood -24948.355 > -24948.357
+2.855 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file case_report.aln.splits.nex
+Total tree length: 2.287
+
+Total number of iterations: 239
+CPU time used for tree search: 2346.655 sec (0h:39m:6s)
+Wall-clock time used for tree search: 795.100 sec (0h:13m:15s)
+Total CPU time used: 3414.493 sec (0h:56m:54s)
+Total wall-clock time used: 1031.984 sec (0h:17m:11s)
+UFBoot trees printed to case_report.aln.ufboot
+
+Computing bootstrap consensus tree...
+Reading input file case_report.aln.splits.nex...
+438 taxa and 8812 splits.
+Consensus tree written to case_report.aln.contree
+Reading input trees file case_report.aln.contree
+Log-likelihood of consensus tree: -24948.873
+
+Analysis results written to: 
+  IQ-TREE report:                case_report.aln.iqtree
+  Maximum-likelihood tree:       case_report.aln.treefile
+  Likelihood distances:          case_report.aln.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          case_report.aln.splits.nex
+  Consensus tree:                case_report.aln.contree
+  UFBoot trees:                  case_report.aln.ufboot
+  Screen log file:               case_report.aln.log
+
+Date and Time: Tue Aug 11 17:48:24 2026
